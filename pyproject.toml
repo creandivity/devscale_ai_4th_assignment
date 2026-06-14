@@ -1,0 +1,10 @@
+[project]
+name = "aiagent-sdk"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "openai-agents[any-llm,litellm,sqlalchemy]>=0.17.5",
+    "python-dotenv>=1.2.2",
+    "sqlmodel>=0.0.38",
+]
